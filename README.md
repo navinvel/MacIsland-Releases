@@ -206,12 +206,12 @@ If you enjoy using MacIsland and would like to support its continued development
 
 ## 💬 Feedback & Support
 
-Your feedback helps improve MacIsland.
+Your feedback helps improve MacIsland!
 
-- **Bug reports:** [Open an issue](https://github.com/navinvel/MacIsland-Releases/issues)
-- **Feature requests:** [Open an issue](https://github.com/navinvel/MacIsland-Releases/issues)
-- **Downloads:** [View all releases](https://github.com/navinvel/MacIsland-Releases/releases)
-- **Contact:** Use the GitHub repository to reach the developer.
+- **Reviews & Feedback:** [Share your experience, suggestions and ideas](https://github.com/navinvel/MacIsland-Releases/discussions/categories/reviews-feedback)
+- **Bug reports:** [Open an issue](https://github.com/navinvel/MacIsland-Releases/discussions/categories/reviews-feedback)
+- **Feature requests:** [Suggest a feature](https://github.com/navinvel/MacIsland-Releases/discussions/categories/reviews-feedback)
+- **Downloads:** [View all releases](https://github.com/navinvel/MacIsland-Releases/discussions/categories/reviews-feedback)
 
 If you enjoy MacIsland, consider giving the repository a ⭐ on GitHub.
 
