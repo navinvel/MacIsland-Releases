@@ -184,6 +184,16 @@ Automatic weather location uses an IP-based city lookup. You can also select a c
   </a>
 </p>
 
+### Verify your download
+
+You can verify the integrity of your downloaded DMG using SHA-256:
+
+```bash
+shasum -a 256 MacIsland.dmg
+```
+
+Compare the result with the hash in [checksums.txt](https://github.com/navinvel/MacIsland-Releases/blob/main/checksums.txt).
+
 ### Security Notice
 
 This release is not notarized by Apple. macOS may display a security warning when opening the application.
